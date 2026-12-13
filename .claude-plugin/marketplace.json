@@ -1,0 +1,5 @@
+{
+  "name": "holo-hud",
+  "owner": { "name": "wooparang-hub" },
+  "plugins": [{ "name": "holo-hud", "source": "./" }]
+}
